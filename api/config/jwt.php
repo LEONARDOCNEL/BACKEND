@@ -9,7 +9,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'OPTIONS') {
 }
 
 class JWT {
-    private $secret_key = "mi_clave_secreta_muy_segura_2024";
+    private $secret_key = "clave_super_secreta_larga_para_produccion_2024!";
     private $algorithm = 'HS256';
 
     public function generateToken($payload) {
